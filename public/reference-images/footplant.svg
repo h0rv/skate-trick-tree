@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Footplant">
+  <rect width="1200" height="720" fill="#f7f7f5"/>
+  <rect x="56" y="56" width="1088" height="608" rx="40" fill="#ffffff" stroke="#dc2626" stroke-width="14"/>
+  <rect x="96" y="96" width="180" height="52" rx="26" fill="#dc2626" opacity="0.12"/>
+  <text x="186" y="129" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#dc2626">trick</text>
+  <text x="600" y="332" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="800" fill="#111111">Footplant</text>
+  <text x="600" y="408" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#666666">Transition / Bowl</text>
+  <text x="600" y="560" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="22" fill="#888888">Reference image placeholder</text>
+</svg>

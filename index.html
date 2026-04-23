@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skate Trick Graph — A Civ-style tech tree for skateboarding</title>
+    <meta
+      name="description"
+      content="A curated Civ-style tech tree for skateboarding: strongest prerequisite and branch-opening edges across flatground, transition, cruising, freestyle, and downhill."
+    />
+    <meta property="og:title" content="Skate Trick Graph" />
+    <meta property="og:description" content="A curated Civ-style tech tree for skateboarding." />
+    <meta property="og:type" content="website" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <div class="hud">
+        <div class="legend" aria-label="edge legend">
+          <span><i class="swatch swatch-requires"></i>requires</span>
+          <span><i class="swatch swatch-opens"></i>opens</span>
+        </div>
+        <div class="controls">
+          <input
+            id="search-input"
+            class="search-input"
+            list="node-search-options"
+            type="search"
+            placeholder="search"
+            aria-label="Search nodes"
+          />
+          <datalist id="node-search-options"></datalist>
+          <button id="zoom-out" class="button" type="button" aria-label="Zoom out">−</button>
+          <button id="zoom-in" class="button" type="button" aria-label="Zoom in">+</button>
+          <button id="reset-focus" class="button" type="button">reset</button>
+        </div>
+      </div>
+
+      <div id="graph-stage" class="graph-stage">
+        <div id="graph-inner" class="graph-inner">
+          <div id="cy" class="graph-canvas" aria-label="Skate trick graph"></div>
+        </div>
+
+        <aside id="detail-card" class="detail-card"></aside>
+      </div>
+    </div>
+  </body>
+</html>
